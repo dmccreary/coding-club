@@ -5,6 +5,8 @@ image: sims/bias-privacy-risk-sorter/bias-privacy-risk-sorter.png
 status: built
 library: p5.js
 bloom_level: Evaluate (L5)
+social:
+  cards: false
 ---
 
 # Bias and Privacy Risk Sorter

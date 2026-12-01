@@ -2,6 +2,8 @@
 title: "Moving Rainbow Base Kit"
 description: "The club's most popular kit: a Raspberry Pi Pico driving a 30-pixel NeoPixel LED strip, with two push buttons to change patterns, a small breadboard, jumpe"
 image: kits/moving-rainbow-base/moving-rainbow-base.jpg
+social:
+  cards: false
 ---
 
 # Moving Rainbow Base Kit

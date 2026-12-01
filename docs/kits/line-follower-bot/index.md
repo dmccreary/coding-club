@@ -2,6 +2,8 @@
 title: "Line Follower Bot"
 description: "A robot that follows a line on the floor using TCRT5000 IR reflectance sensors."
 image: kits/line-follower-bot/line-follower-bot.jpg
+social:
+  cards: false
 ---
 
 # Line Follower Bot

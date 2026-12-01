@@ -5,6 +5,8 @@ image: sims/kits-ready-to-go-further/kits-ready-to-go-further.png
 status: built
 library: Infographic overlay (grid-diagram.js)
 bloom_level: Remember (L1)
+social:
+  cards: false
 ---
 
 # Kits Ready to Go Further

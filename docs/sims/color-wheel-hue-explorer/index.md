@@ -5,6 +5,8 @@ image: sims/color-wheel-hue-explorer/color-wheel-hue-explorer.png
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Color Wheel Hue Explorer

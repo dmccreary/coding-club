@@ -2,6 +2,8 @@
 title: "ST7735 Digital Clock"
 description: "A low-cost 1.8 160x128 color LCD clock, an ideal starter color display for clock kits."
 image: kits/st7735/st7735.jpg
+social:
+  cards: false
 ---
 
 # ST7735 Digital Clock

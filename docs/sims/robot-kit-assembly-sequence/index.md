@@ -5,6 +5,8 @@ image: sims/robot-kit-assembly-sequence/robot-kit-assembly-sequence.png
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Robot Kit Assembly Sequence

@@ -5,6 +5,8 @@ image: sims/coding-club-ecosystem-map/coding-club-ecosystem-map.png
 status: built
 library: vis-network
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Coding Club Ecosystem Map

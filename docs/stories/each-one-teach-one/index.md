@@ -1,7 +1,7 @@
 ---
 title: Each One Teach One - The Founding of CoderDojo
 description: A graphic-novel story of how a teenage iPod hacker in Cork and an entrepreneur-mentor turned an after-school coding club into CoderDojo, the free, worldwide coding-club movement.
-image: /stories/each-one-teach-one/cover.png
+image: stories/each-one-teach-one/cover.png
 og:image: /stories/each-one-teach-one/cover.png
 twitter:image: /stories/each-one-teach-one/cover.png
 social:

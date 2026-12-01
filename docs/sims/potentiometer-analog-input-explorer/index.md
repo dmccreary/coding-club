@@ -5,6 +5,8 @@ image: sims/potentiometer-analog-input-explorer/potentiometer-analog-input-explo
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Potentiometer Analog Input Explorer

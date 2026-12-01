@@ -5,6 +5,8 @@ image: sims/interest-survey-results/interest-survey-results.png
 status: built
 library: Chart.js
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Interest Survey Results

@@ -5,6 +5,8 @@ image: sims/institutional-funding-partnership-map/institutional-funding-partners
 status: built
 library: vis-network
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Institutional Funding Partnership Map

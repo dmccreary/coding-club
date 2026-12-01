@@ -5,6 +5,8 @@ image: sims/ohms-law-current-calculator/ohms-law-current-calculator.png
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Ohm's Law Current Calculator

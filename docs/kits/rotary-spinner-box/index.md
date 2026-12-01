@@ -2,6 +2,8 @@
 title: "Rotary Spinner Box"
 description: "A hand-held light-up box with a 12-LED strip that students control with a spinning knob (rotary encoder) and two buttons."
 image: kits/rotary-spinner-box/rotary-spinner-box.jpg
+social:
+  cards: false
 ---
 
 # Rotary Spinner Box

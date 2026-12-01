@@ -5,6 +5,8 @@ image: sims/session-room-safety-map/session-room-safety-map.png
 status: built
 library: Infographic overlay (diagram.js)
 bloom_level: Remember (L1)
+social:
+  cards: false
 ---
 
 # Session Room Safety and Logistics Map

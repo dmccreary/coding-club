@@ -5,6 +5,8 @@ image: sims/ai-agent-loop-explorer/ai-agent-loop-explorer.png
 status: built
 library: p5.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # AI Agent Loop Explorer

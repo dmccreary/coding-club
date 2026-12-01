@@ -5,6 +5,8 @@ image: sims/equity-audit-checklist/equity-audit-checklist.png
 status: built
 library: p5.js
 bloom_level: Evaluate (L5)
+social:
+  cards: false
 ---
 
 # Equity Audit Checklist

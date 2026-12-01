@@ -2,6 +2,8 @@
 title: "MAX7219 Clocks"
 description: "Clocks built on the MAX7219 chip, which drives a row of seven-segment displays (or an LED matrix) over one serial interface."
 image: kits/max7219/max7219.jpg
+social:
+  cards: false
 ---
 
 # MAX7219 Clocks

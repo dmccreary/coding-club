@@ -5,6 +5,8 @@ image: sims/notification-lead-time-timeline/notification-lead-time-timeline.png
 status: built
 library: vis-timeline
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Notification Lead Time Timeline

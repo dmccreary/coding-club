@@ -5,6 +5,8 @@ image: sims/three-curriculum-tracks/three-curriculum-tracks.png
 status: built
 library: Infographic overlay (grid-diagram.js)
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Three Curriculum Tracks

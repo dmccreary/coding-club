@@ -5,6 +5,8 @@ image: sims/progress-dashboard-explorer/progress-dashboard-explorer.png
 status: built
 library: Chart.js
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Progress Dashboard Explorer

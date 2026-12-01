@@ -5,6 +5,8 @@ image: sims/email-list-segments-venn/email-list-segments-venn.png
 status: built
 library: p5.js
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Email List Segments

@@ -5,6 +5,8 @@ image: sims/generic-vs-ai-challenge-card/generic-vs-ai-challenge-card.png
 status: built
 library: p5.js
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Generic vs AI Challenge Card

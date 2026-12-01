@@ -5,6 +5,8 @@ image: sims/prompt-refinement-step-through/prompt-refinement-step-through.png
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Prompt Refinement Step-Through

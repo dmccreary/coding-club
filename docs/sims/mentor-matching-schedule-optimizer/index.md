@@ -5,6 +5,8 @@ image: sims/mentor-matching-schedule-optimizer/mentor-matching-schedule-optimize
 status: built
 library: vis-network
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Mentor Matching and Schedule Optimizer

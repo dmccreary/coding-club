@@ -2,6 +2,8 @@
 title: "Larson Scanner Pumpkin"
 description: "The Knight Rider/Cylon scanner light effect on a 144-pixel-per-meter LED strip glued into a craft pumpkin."
 image: kits/larson-scanner/larson-scanner.jpg
+social:
+  cards: false
 ---
 
 # Larson Scanner Pumpkin

@@ -2,6 +2,8 @@
 title: "Cylon Pumpkin"
 description: "A craft foam pumpkin with a dense 144-pixel-per-meter NeoPixel strip that shows a scanning Cylon eye effect."
 image: kits/cylon-pumpkin/cylon-pumpkin.jpg
+social:
+  cards: false
 ---
 
 # Cylon Pumpkin

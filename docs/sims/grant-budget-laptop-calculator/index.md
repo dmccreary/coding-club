@@ -5,6 +5,8 @@ image: sims/grant-budget-laptop-calculator/grant-budget-laptop-calculator.png
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Grant Budget Laptop Calculator

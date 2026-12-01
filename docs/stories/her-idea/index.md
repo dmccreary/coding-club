@@ -1,7 +1,7 @@
 ---
 title: Her Idea - Laura's Jellyfish Costume
 description: A graphic-novel story of a reluctant hackathon teenager whose glowing LED costume idea turned her into a coder overnight - and brought three friends the next year.
-image: /stories/her-idea/cover.png
+image: stories/her-idea/cover.png
 og:image: /stories/her-idea/cover.png
 twitter:image: /stories/her-idea/cover.png
 social:

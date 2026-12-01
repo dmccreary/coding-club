@@ -1,7 +1,7 @@
 ---
 title: Code for Every Kid - Reshma Saujani's Girls Who Code
 description: A graphic-novel story of how attorney and congressional candidate Reshma Saujani noticed a computer science classroom missing its girls, then left politics to found Girls Who Code in 2012.
-image: /stories/code-for-every-kid/cover.png
+image: stories/code-for-every-kid/cover.png
 og:image: /stories/code-for-every-kid/cover.png
 twitter:image: /stories/code-for-every-kid/cover.png
 social:

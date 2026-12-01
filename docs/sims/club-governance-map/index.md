@@ -5,6 +5,8 @@ image: sims/club-governance-map/club-governance-map.png
 status: built
 library: vis-network
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Club Governance Map

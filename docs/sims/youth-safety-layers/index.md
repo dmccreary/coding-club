@@ -5,6 +5,8 @@ image: sims/youth-safety-layers/youth-safety-layers.png
 status: built
 library: Infographic overlay (grid-diagram.js)
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Layers of Youth Digital Safety

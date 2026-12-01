@@ -5,6 +5,8 @@ image: sims/pir-detection-zone-map/pir-detection-zone-map.png
 status: built
 library: Infographic overlay (diagram.js)
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # PIR Detection Zone Map

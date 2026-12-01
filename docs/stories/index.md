@@ -1,10 +1,12 @@
 ---
 title: "Stories"
 description: "Illustrated graphic-novel stories connecting Coding Club lessons to grounded club case studies and the founders of the coding-club movement"
-image: /stories/broken-wires/cover.png
+image: stories/broken-wires/cover.png
 og:image: /stories/broken-wires/cover.png
 hide:
     toc
+social:
+  cards: false
 ---
 
 # Stories

@@ -2,6 +2,8 @@
 title: "Tilt-a-Rainbow Kit"
 description: "A 16x16 NeoPixel matrix (256 pixels) with a LIS3DH accelerometer, so tilting the board rolls the lights around. It has two buttons to change modes."
 image: kits/16x16-matrix-accel/16x16-matrix-accel.jpg
+social:
+  cards: false
 ---
 
 # Tilt-a-Rainbow Kit

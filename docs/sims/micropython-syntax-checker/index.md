@@ -5,6 +5,8 @@ image: sims/micropython-syntax-checker/micropython-syntax-checker.png
 status: built
 library: p5.js
 bloom_level: Remember (L1)
+social:
+  cards: false
 ---
 
 # MicroPython Syntax Checker

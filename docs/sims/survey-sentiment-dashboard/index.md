@@ -5,6 +5,8 @@ image: sims/survey-sentiment-dashboard/survey-sentiment-dashboard.png
 status: built
 library: Chart.js
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Survey Themes and Sentiment Dashboard

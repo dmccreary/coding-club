@@ -5,6 +5,8 @@ image: sims/club-health-metrics-dashboard/club-health-metrics-dashboard.png
 status: built
 library: Chart.js
 bloom_level: Evaluate (L5)
+social:
+  cards: false
 ---
 
 # Club Health Metrics Dashboard

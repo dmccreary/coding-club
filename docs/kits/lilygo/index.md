@@ -2,6 +2,8 @@
 title: "LILYGO T-Display RP2040 Kit"
 description: "An RP2040 board with a built-in 1.14 240x135 color LCD (ST7789V) and a high-quality, flicker-free driver."
 image: kits/lilygo/lilygo.jpg
+social:
+  cards: false
 ---
 
 # LILYGO T-Display RP2040 Kit

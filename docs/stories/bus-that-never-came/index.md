@@ -1,7 +1,7 @@
 ---
 title: The Bus That Never Came - Grace Finds the Barrier Nobody Saw
 description: A graphic-novel story of a coding club proud of its open enrollment - until a mentor discovers the real reason one neighborhood's families never show up.
-image: /stories/bus-that-never-came/cover.png
+image: stories/bus-that-never-came/cover.png
 og:image: /stories/bus-that-never-came/cover.png
 twitter:image: /stories/bus-that-never-came/cover.png
 social:

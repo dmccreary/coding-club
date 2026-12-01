@@ -1,7 +1,7 @@
 ---
 title: The Clubhouse With No Locked Doors - The First Computer Clubhouse
 description: In 1993 Boston, MIT Media Lab researchers and the Computer Museum built a computer lab with no fixed curriculum and no locked cabinets - just real tools, real mentors, and teens who got to decide what to make.
-image: /stories/clubhouse-with-no-locked-doors/cover.png
+image: stories/clubhouse-with-no-locked-doors/cover.png
 og:image: /stories/clubhouse-with-no-locked-doors/cover.png
 twitter:image: /stories/clubhouse-with-no-locked-doors/cover.png
 social:

@@ -5,6 +5,8 @@ image: sims/resistor-color-code-calculator/resistor-color-code-calculator.png
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Resistor Color Code Calculator

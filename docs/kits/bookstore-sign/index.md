@@ -2,6 +2,8 @@
 title: "BookStore Sign"
 description: "A 134-pixel NeoPixel sign that spells out the word Bookstore."
 image: kits/bookstore-sign/bookstore-sign.jpg
+social:
+  cards: false
 ---
 
 # BookStore Sign

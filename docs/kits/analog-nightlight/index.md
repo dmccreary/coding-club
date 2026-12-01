@@ -2,6 +2,8 @@
 title: "Analog Nightlight"
 description: "A no-code nightlight: an LED noodle switched by a photoresistor and a 2N2222 transistor on perfboard, powered by a USB wall adapter."
 image: kits/analog-nightlight/analog-nightlight.jpg
+social:
+  cards: false
 ---
 
 # Analog Nightlight

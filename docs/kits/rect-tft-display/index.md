@@ -2,6 +2,8 @@
 title: "Knob Clock Kit"
 description: "A color-screen clock with one turn-and-press knob and one button. Students start by blinking a light and finish with five clock faces."
 image: kits/rect-tft-display/rect-tft-display.jpg
+social:
+  cards: false
 ---
 
 # Knob Clock Kit

@@ -5,6 +5,8 @@ image: sims/ai-agent-rollout-pipeline/ai-agent-rollout-pipeline.png
 status: built
 library: Mermaid
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # The AI Agent Rollout Pipeline

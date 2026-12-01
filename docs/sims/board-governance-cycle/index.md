@@ -5,6 +5,8 @@ image: sims/board-governance-cycle/board-governance-cycle.png
 status: built
 library: Mermaid
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Board Governance Cycle

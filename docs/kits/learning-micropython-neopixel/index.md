@@ -2,6 +2,8 @@
 title: "NeoPixel Kit"
 description: "A low-cost kit used in many of Dan's classes: a Pico, a half-size breadboard, and a WS2812B LED strip (8 to 60 pixels)."
 image: kits/learning-micropython-neopixel/learning-micropython-neopixel.jpg
+social:
+  cards: false
 ---
 
 # NeoPixel Kit

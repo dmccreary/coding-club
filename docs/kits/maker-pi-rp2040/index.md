@@ -2,6 +2,8 @@
 title: "Maker Pi RP2040 Robotics Kit"
 description: "Cytron's single robotics board with motor drivers, NeoPixels, buttons, a buzzer, and Grove ports. It is the controller for the club's low-cost robots."
 image: kits/maker-pi-rp2040/maker-pi-rp2040.jpg
+social:
+  cards: false
 ---
 
 # Maker Pi RP2040 Robotics Kit

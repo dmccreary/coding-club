@@ -5,6 +5,8 @@ image: sims/circuit-troubleshooting-workflow/circuit-troubleshooting-workflow.pn
 status: built
 library: Mermaid
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Circuit Troubleshooting Workflow

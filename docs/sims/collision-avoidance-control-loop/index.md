@@ -5,6 +5,8 @@ image: sims/collision-avoidance-control-loop/collision-avoidance-control-loop.pn
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Collision Avoidance Control Loop

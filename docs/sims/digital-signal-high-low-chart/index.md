@@ -5,6 +5,8 @@ image: sims/digital-signal-high-low-chart/digital-signal-high-low-chart.png
 status: built
 library: Chart.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Digital Signal HIGH/LOW Chart

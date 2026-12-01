@@ -5,6 +5,8 @@ image: sims/message-channel-decision-tree/message-channel-decision-tree.png
 status: built
 library: Mermaid
 bloom_level: Evaluate (L5)
+social:
+  cards: false
 ---
 
 # Message Channel Decision Tree

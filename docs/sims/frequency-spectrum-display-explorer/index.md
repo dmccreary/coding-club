@@ -5,6 +5,8 @@ image: sims/frequency-spectrum-display-explorer/frequency-spectrum-display-explo
 status: built
 library: p5.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Frequency Spectrum Display Explorer

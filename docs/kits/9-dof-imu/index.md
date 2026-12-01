@@ -2,6 +2,8 @@
 title: "9-DOF IMU Kit"
 description: "Wires a 9-axis motion sensor to a bare Pico and shows live numbers proving a robot can sense which way it is turning."
 image: kits/9-dof-imu/9-dof-imu.jpg
+social:
+  cards: false
 ---
 
 # 9-DOF IMU Kit

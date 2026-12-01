@@ -5,6 +5,8 @@ image: sims/tangible-reward-ladder/tangible-reward-ladder.png
 status: built
 library: Infographic overlay (diagram.js)
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # The Tangible Reward Ladder

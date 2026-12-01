@@ -1,7 +1,7 @@
 ---
 title: First Steps Across the Threshold - The First Sixty Seconds of a Coding Club
 description: A graphic-novel story of a nervous family frozen at a coding club's doorway, and the small welcome ritual that decides whether they ever come back.
-image: /stories/first-steps-across-threshold/cover.png
+image: stories/first-steps-across-threshold/cover.png
 og:image: /stories/first-steps-across-threshold/cover.png
 twitter:image: /stories/first-steps-across-threshold/cover.png
 social:

@@ -5,6 +5,8 @@ image: sims/growth-mindset-coaching-response-flow/growth-mindset-coaching-respon
 status: built
 library: Mermaid
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Growth Mindset Coaching Response Flow

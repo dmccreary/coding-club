@@ -2,6 +2,8 @@
 title: "Digital Nightlight"
 description: "A Pico on a breadboard with a button, two potentiometers, a power switch, and a photoresistor, so the LED strip shows a pattern only when the room is dark."
 image: kits/digital-nightlight/digital-nightlight.jpg
+social:
+  cards: false
 ---
 
 # Digital Nightlight

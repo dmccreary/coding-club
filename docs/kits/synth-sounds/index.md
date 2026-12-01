@@ -2,6 +2,8 @@
 title: "Synthesizing Robot Sounds"
 description: "Makes R2-D2-style robot sounds from a single GPIO pin by switching it on and off at different speeds, with no audio chip and no stored recordings."
 image: kits/synth-sounds/synth-sounds.jpg
+social:
+  cards: false
 ---
 
 # Synthesizing Robot Sounds

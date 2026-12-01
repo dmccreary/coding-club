@@ -5,6 +5,8 @@ image: sims/h-bridge-direction-speed-control/h-bridge-direction-speed-control.pn
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # H-Bridge Direction and Speed Control

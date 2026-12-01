@@ -5,6 +5,8 @@ image: sims/attendance-enrollment-trend-explorer/attendance-enrollment-trend-exp
 status: built
 library: Chart.js
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Attendance and Enrollment Trend Explorer

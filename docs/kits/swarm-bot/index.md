@@ -2,6 +2,8 @@
 title: "Swarm Robot"
 description: "A build plan for a heading-follower robot swarm, using the Cytron Robo Pico, a Pico W, and an L3GD20 + LSM303DLHC 9-DOF IMU (the module was purchased for $"
 image: kits/swarm-bot/swarm-bot.jpg
+social:
+  cards: false
 ---
 
 # Swarm Robot

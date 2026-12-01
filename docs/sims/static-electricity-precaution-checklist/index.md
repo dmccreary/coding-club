@@ -5,6 +5,8 @@ image: sims/static-electricity-precaution-checklist/static-electricity-precautio
 status: built
 library: Infographic overlay (diagram.js)
 bloom_level: Remember (L1)
+social:
+  cards: false
 ---
 
 # Static Electricity Precaution Checklist

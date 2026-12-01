@@ -5,6 +5,8 @@ image: sims/moving-rainbow-wiring-diagram/moving-rainbow-wiring-diagram.png
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Moving Rainbow Wiring Diagram

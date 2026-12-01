@@ -5,6 +5,8 @@ image: sims/motor-type-comparison-explorer/motor-type-comparison-explorer.png
 status: built
 library: p5.js
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Motor Type Comparison Explorer

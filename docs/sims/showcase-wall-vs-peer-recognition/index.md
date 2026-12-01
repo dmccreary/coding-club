@@ -5,6 +5,8 @@ image: sims/showcase-wall-vs-peer-recognition/showcase-wall-vs-peer-recognition.
 status: built
 library: Infographic overlay (grid-diagram.js)
 bloom_level: Evaluate (L5)
+social:
+  cards: false
 ---
 
 # Showcase Wall vs Peer Recognition Activity

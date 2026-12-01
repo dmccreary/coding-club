@@ -5,6 +5,8 @@ image: sims/coding-help-agent-handoff/coding-help-agent-handoff.png
 status: built
 library: Mermaid
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Where a Coding-Help Request Goes

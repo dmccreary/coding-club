@@ -5,6 +5,8 @@ image: sims/club-improvement-cycle/club-improvement-cycle.png
 status: built
 library: p5.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # The Club Improvement Cycle

@@ -5,6 +5,8 @@ image: sims/ai-agent-roster-network/ai-agent-roster-network.png
 status: built
 library: vis-network
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Meet the Club's AI Agent Roster

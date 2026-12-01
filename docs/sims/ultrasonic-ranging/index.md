@@ -5,6 +5,8 @@ image: sims/ultrasonic-ranging/ultrasonic-ranging.png
 status: built
 library: p5.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Ultrasonic Ranging Explorer

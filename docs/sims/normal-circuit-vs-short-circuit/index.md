@@ -5,6 +5,8 @@ image: sims/normal-circuit-vs-short-circuit/normal-circuit-vs-short-circuit.png
 status: built
 library: Infographic overlay (diagram.js)
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Normal Circuit vs. Short Circuit

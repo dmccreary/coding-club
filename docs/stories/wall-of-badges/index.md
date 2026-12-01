@@ -1,7 +1,7 @@
 ---
 title: The Wall of Badges - Zora Earns Her Place in Tech
 description: A graphic-novel story of a coding club student who quietly believed coding wasn't for her, until one small badge on a shared wall started to change her mind.
-image: /stories/wall-of-badges/cover.png
+image: stories/wall-of-badges/cover.png
 og:image: /stories/wall-of-badges/cover.png
 twitter:image: /stories/wall-of-badges/cover.png
 social:

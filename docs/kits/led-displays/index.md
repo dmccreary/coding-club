@@ -2,6 +2,8 @@
 title: "LED Display Clock"
 description: "A clock using the TM1637 4-digit LED display module."
 image: kits/led-displays/led-displays.jpg
+social:
+  cards: false
 ---
 
 # LED Display Clock

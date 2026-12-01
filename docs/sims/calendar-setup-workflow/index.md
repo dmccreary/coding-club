@@ -5,6 +5,8 @@ image: sims/calendar-setup-workflow/calendar-setup-workflow.png
 status: built
 library: Mermaid
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Club Calendar Setup Workflow

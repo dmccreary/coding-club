@@ -5,6 +5,8 @@ image: sims/temperature-sensor-reading-explorer/temperature-sensor-reading-explo
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Temperature Sensor Reading Explorer

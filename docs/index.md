@@ -2,6 +2,8 @@
 title: 'Coding Club'
 description: 'An interactive intelligent textbook on how to create, organize, promote and run a coding club.'
 image: img/cover.png
+social:
+  cards: false
 ---
 <style>
 .md-content__inner h1 {display: none !important;}

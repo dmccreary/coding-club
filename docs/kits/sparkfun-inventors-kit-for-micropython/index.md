@@ -2,6 +2,8 @@
 title: "SparkFun Inventor's Kit for MicroPython"
 description: "A higher-end kit from SparkFun with better-quality parts and full MicroPython support. It is the top of the Chapter 21 price comparison."
 image: kits/sparkfun-inventors-kit-for-micropython/sparkfun-inventors-kit-for-micropython.jpg
+social:
+  cards: false
 ---
 
 # SparkFun Inventor's Kit for MicroPython

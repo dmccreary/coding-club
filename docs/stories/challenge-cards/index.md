@@ -1,7 +1,7 @@
 ---
 title: Challenge Cards Bring Focus - Sally's Fix for a Distracted Room
 description: A graphic-novel story of how one volunteer built a tiered set of green, blue, and black challenge cards to pull students back from their phones and into building.
-image: /stories/challenge-cards/cover.png
+image: stories/challenge-cards/cover.png
 og:image: /stories/challenge-cards/cover.png
 twitter:image: /stories/challenge-cards/cover.png
 social:

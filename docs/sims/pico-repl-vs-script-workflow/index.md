@@ -5,6 +5,8 @@ image: sims/pico-repl-vs-script-workflow/pico-repl-vs-script-workflow.png
 status: built
 library: p5.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Pico REPL vs Script Workflow

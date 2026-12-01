@@ -5,6 +5,8 @@ image: sims/mentor-development-pipeline/mentor-development-pipeline.png
 status: built
 library: Mermaid
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Mentor Development Pipeline

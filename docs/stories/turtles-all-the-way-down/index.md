@@ -1,7 +1,7 @@
 ---
 title: Turtles All the Way Down - Seymour Papert's Powerful Ideas
 description: A graphic-novel life of Seymour Papert, who studied with Piaget, co-created LOGO and turtle graphics at MIT, and coined "constructionism" - the idea behind every hands-on coding club.
-image: /stories/turtles-all-the-way-down/cover.png
+image: stories/turtles-all-the-way-down/cover.png
 og:image: /stories/turtles-all-the-way-down/cover.png
 twitter:image: /stories/turtles-all-the-way-down/cover.png
 social:

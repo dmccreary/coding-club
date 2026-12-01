@@ -5,6 +5,8 @@ image: sims/electrical-safety-rules-poster/electrical-safety-rules-poster.png
 status: built
 library: Infographic overlay (grid-diagram.js)
 bloom_level: Remember (L1)
+social:
+  cards: false
 ---
 
 # Electrical Safety Rules Poster

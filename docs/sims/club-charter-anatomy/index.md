@@ -5,6 +5,8 @@ image: sims/club-charter-anatomy/club-charter-anatomy.png
 status: built
 library: vis-network
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Anatomy of a Club Charter

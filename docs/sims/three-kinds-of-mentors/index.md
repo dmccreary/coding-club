@@ -5,6 +5,8 @@ image: sims/three-kinds-of-mentors/three-kinds-of-mentors.png
 status: built
 library: Infographic overlay (grid-diagram.js)
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Three Kinds of Mentors

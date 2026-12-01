@@ -1,7 +1,7 @@
 ---
 title: The Empty Chair - Renee Learns What a Mentor Ratio Is For
 description: A graphic-novel story of a coding club session that spirals into chaos with one overwhelmed mentor - and the strict 3:1 ratio that brings it back under control.
-image: /stories/empty-chair/cover.png
+image: stories/empty-chair/cover.png
 og:image: /stories/empty-chair/cover.png
 twitter:image: /stories/empty-chair/cover.png
 social:

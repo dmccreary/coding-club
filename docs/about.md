@@ -1,7 +1,9 @@
 ---
 title: "About This Book"
 description: "About Coding Club — why it exists, who it is for, what twelve years of running clubs taught us, and how to cite it."
-image: /coding-club/img/cover.png
+image: img/cover.png
+social:
+  cards: false
 ---
 
 # About This Book

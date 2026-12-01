@@ -5,6 +5,8 @@ image: sims/automated-communication-pipeline/automated-communication-pipeline.pn
 status: built
 library: Mermaid
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Automated Communication Pipeline

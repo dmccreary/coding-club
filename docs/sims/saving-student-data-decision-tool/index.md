@@ -5,6 +5,8 @@ image: sims/saving-student-data-decision-tool/saving-student-data-decision-tool.
 status: built
 library: p5.js
 bloom_level: Evaluate (L5)
+social:
+  cards: false
 ---
 
 # Saving Student Data Decision Tool

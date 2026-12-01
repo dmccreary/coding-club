@@ -5,6 +5,8 @@ image: sims/fundraising-channel-yield-comparison/fundraising-channel-yield-compa
 status: built
 library: Chart.js
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Fundraising Channel Yield Comparison

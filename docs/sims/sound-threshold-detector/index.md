@@ -5,6 +5,8 @@ image: sims/sound-threshold-detector/sound-threshold-detector.png
 status: built
 library: p5.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Sound Threshold Detector

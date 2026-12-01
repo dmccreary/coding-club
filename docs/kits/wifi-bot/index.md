@@ -2,6 +2,8 @@
 title: "Wireless STEM Robot"
 description: "A robot built on the Cytron Robo Pico board with a Raspberry Pi Pico W, so students can drive it over WiFi or Bluetooth."
 image: kits/wifi-bot/wifi-bot.jpg
+social:
+  cards: false
 ---
 
 # Wireless STEM Robot

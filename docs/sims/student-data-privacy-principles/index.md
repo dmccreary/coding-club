@@ -5,6 +5,8 @@ image: sims/student-data-privacy-principles/student-data-privacy-principles.png
 status: built
 library: Mermaid
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Student Data Privacy Principles

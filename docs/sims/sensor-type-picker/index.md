@@ -5,6 +5,8 @@ image: sims/sensor-type-picker/sensor-type-picker.png
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Sensor Type Picker

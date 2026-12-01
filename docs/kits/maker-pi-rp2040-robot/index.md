@@ -2,6 +2,8 @@
 title: "Collision Avoidance Robot"
 description: "A Cytron Maker Pi RP2040 robot with a distance sensor that stops, backs up, and turns before hitting obstacles. It is the robot behind the club's collision"
 image: kits/maker-pi-rp2040-robot/maker-pi-rp2040-robot.jpg
+social:
+  cards: false
 ---
 
 # Collision Avoidance Robot

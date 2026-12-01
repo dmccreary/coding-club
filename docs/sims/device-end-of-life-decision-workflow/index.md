@@ -5,6 +5,8 @@ image: sims/device-end-of-life-decision-workflow/device-end-of-life-decision-wor
 status: built
 library: Mermaid
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Device End-of-Life Decision Workflow

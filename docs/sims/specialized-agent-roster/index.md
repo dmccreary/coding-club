@@ -5,6 +5,8 @@ image: sims/specialized-agent-roster/specialized-agent-roster.png
 status: built
 library: vis-network
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Meet the Specialized Agent Roster

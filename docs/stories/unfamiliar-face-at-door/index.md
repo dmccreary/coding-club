@@ -1,7 +1,7 @@
 ---
 title: The Unfamiliar Face at the Door - Marisol Closes a Gap
 description: A graphic-novel story of a library coding club volunteer coordinator who realizes she has no process for vetting new mentors - and builds one before the next stranger walks in.
-image: /stories/unfamiliar-face-at-door/cover.png
+image: stories/unfamiliar-face-at-door/cover.png
 og:image: /stories/unfamiliar-face-at-door/cover.png
 twitter:image: /stories/unfamiliar-face-at-door/cover.png
 social:

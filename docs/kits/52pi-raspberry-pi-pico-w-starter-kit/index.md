@@ -2,6 +2,8 @@
 title: "52Pi Raspberry Pi Pico W Starter Kit"
 description: "A Pico W starter kit (Inland/52Pi K-0582) with a breadboard, ultrasonic and PIR sensors, an OLED and an LCD1602, a DHT11, a stepper motor and driver, a ser"
 image: kits/52pi-raspberry-pi-pico-w-starter-kit/52pi-raspberry-pi-pico-w-starter-kit.jpg
+social:
+  cards: false
 ---
 
 # 52Pi Raspberry Pi Pico W Starter Kit

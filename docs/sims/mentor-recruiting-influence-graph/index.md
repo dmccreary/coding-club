@@ -5,6 +5,8 @@ image: sims/mentor-recruiting-influence-graph/mentor-recruiting-influence-graph.
 status: built
 library: vis-network
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Mentor Recruiting Influence Graph

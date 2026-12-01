@@ -5,6 +5,8 @@ image: sims/feedback-loop-cycle/feedback-loop-cycle.png
 status: built
 library: Mermaid
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Feedback Loop Cycle

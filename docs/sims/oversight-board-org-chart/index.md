@@ -5,6 +5,8 @@ image: sims/oversight-board-org-chart/oversight-board-org-chart.png
 status: built
 library: vis-network
 bloom_level: Remember (L1)
+social:
+  cards: false
 ---
 
 # Oversight Board Org Chart

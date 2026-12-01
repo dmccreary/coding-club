@@ -5,6 +5,8 @@ image: sims/usb-connector-comparison/usb-connector-comparison.png
 status: built
 library: p5.js
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # USB Connector Comparison

@@ -2,6 +2,8 @@
 title: "SH1106 OLED Driver Kit"
 description: "A clock that uses the larger 1.3 SH1106 OLED over I2C."
 image: kits/sh1106/sh1106.jpg
+social:
+  cards: false
 ---
 
 # SH1106 OLED Driver Kit

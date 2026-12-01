@@ -5,6 +5,8 @@ image: sims/club-financial-operations-cycle/club-financial-operations-cycle.png
 status: built
 library: Mermaid
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Club Financial Operations Cycle

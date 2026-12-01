@@ -5,6 +5,8 @@ image: sims/bookmark-folder-structure/bookmark-folder-structure.png
 status: built
 library: Mermaid
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Bookmark Folder Structure

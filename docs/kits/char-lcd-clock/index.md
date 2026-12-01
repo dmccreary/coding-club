@@ -2,6 +2,8 @@
 title: "Character LCD Clock"
 description: "A 16x2 LCD1602 character display with a real-time clock that shows the date, time, and temperature."
 image: kits/char-lcd-clock/char-lcd-clock.jpg
+social:
+  cards: false
 ---
 
 # Character LCD Clock

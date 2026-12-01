@@ -2,6 +2,8 @@
 title: "OLED Wireless Weather Kit"
 description: "An OLED display on a networked Pico that shows the time and weather fetched over WiFi."
 image: kits/oled-wireless/oled-wireless.jpg
+social:
+  cards: false
 ---
 
 # OLED Wireless Weather Kit

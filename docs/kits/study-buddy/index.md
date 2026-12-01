@@ -2,6 +2,8 @@
 title: "Study Buddy Kit"
 description: "The smartwatch-display clock kit with a speaker added and study-focused modes, with new modes and quiz decks downloaded over WiFi."
 image: kits/study-buddy/study-buddy.jpg
+social:
+  cards: false
 ---
 
 # Study Buddy Kit

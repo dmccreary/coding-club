@@ -2,6 +2,8 @@
 title: "Tiny SSD1306 I2C OLED Clock"
 description: "An ideal starter clock using a small 1 OLED with a simple four-wire I2C connection."
 image: kits/ssd1306-i2c/ssd1306-i2c.jpg
+social:
+  cards: false
 ---
 
 # Tiny SSD1306 I2C OLED Clock

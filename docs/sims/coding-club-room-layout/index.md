@@ -5,6 +5,8 @@ image: sims/coding-club-room-layout/coding-club-room-layout.png
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Coding Club Room Layout

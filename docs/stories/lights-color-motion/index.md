@@ -1,7 +1,7 @@
 ---
 title: Lights, Color, Motion! - Peg's Discovery About Student Attention
 description: A graphic-novel story of how one mentor noticed that light, color, and motion pull students in more than any lecture - and rebuilt her labs around that idea.
-image: /stories/lights-color-motion/cover.png
+image: stories/lights-color-motion/cover.png
 og:image: /stories/lights-color-motion/cover.png
 twitter:image: /stories/lights-color-motion/cover.png
 social:

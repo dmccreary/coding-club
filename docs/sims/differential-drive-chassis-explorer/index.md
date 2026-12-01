@@ -5,6 +5,8 @@ image: sims/differential-drive-chassis-explorer/differential-drive-chassis-explo
 status: built
 library: p5.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Differential Drive Chassis Explorer

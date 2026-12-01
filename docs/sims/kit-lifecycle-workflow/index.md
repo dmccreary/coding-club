@@ -5,6 +5,8 @@ image: sims/kit-lifecycle-workflow/kit-lifecycle-workflow.png
 status: built
 library: Mermaid
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Kit Lifecycle Workflow

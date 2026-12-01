@@ -2,6 +2,8 @@
 title: "TM1650 LED Clock"
 description: "A four-digit seven-segment clock driven by the TM1650 LED driver chip."
 image: kits/tm1650-led-clock/tm1650-led-clock.jpg
+social:
+  cards: false
 ---
 
 # TM1650 LED Clock

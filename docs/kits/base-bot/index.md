@@ -2,6 +2,8 @@
 title: "Base STEM Robot"
 description: "The club's classic low-cost collision-avoidance robot. It uses a Cytron Maker Pi RP2040 board on a two-wheel SmartCar chassis, needs no soldering, and is t"
 image: kits/base-bot/base-bot.jpg
+social:
+  cards: false
 ---
 
 # Base STEM Robot

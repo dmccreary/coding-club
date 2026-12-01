@@ -5,6 +5,8 @@ image: sims/ai-content-drafting-pipeline/ai-content-drafting-pipeline.png
 status: built
 library: Mermaid
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # From Draft to Delivered - AI Content Pipeline

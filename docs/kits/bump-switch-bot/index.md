@@ -2,6 +2,8 @@
 title: "Bump Switch Bot"
 description: "A robot that detects walls with simple microswitches mounted on the front instead of complex sensors, an idea from Dan's friend Michael York. The microswit"
 image: kits/bump-switch-bot/bump-switch-bot.jpg
+social:
+  cards: false
 ---
 
 # Bump Switch Bot

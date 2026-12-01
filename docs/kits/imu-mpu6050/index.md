@@ -2,6 +2,8 @@
 title: "Motion Detection Explorer Kit"
 description: "A boxed kit for learning how robots sense motion with the MPU6050 MEMS accelerometer/gyroscope, with readings shown on an OLED."
 image: kits/imu-mpu6050/imu-mpu6050.jpg
+social:
+  cards: false
 ---
 
 # Motion Detection Explorer Kit

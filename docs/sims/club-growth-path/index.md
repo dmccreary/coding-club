@@ -5,6 +5,8 @@ image: sims/club-growth-path/club-growth-path.png
 status: built
 library: vis-timeline
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Club Growth Path

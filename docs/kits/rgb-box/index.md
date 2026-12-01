@@ -2,6 +2,8 @@
 title: "Raspberry Pi RGB Box"
 description: "Three knobs, one each for red, green, and blue, mix the color of a NeoPixel strip inside a clear project box."
 image: kits/rgb-box/rgb-box.jpg
+social:
+  cards: false
 ---
 
 # Raspberry Pi RGB Box

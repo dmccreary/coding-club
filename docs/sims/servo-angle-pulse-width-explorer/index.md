@@ -5,6 +5,8 @@ image: sims/servo-angle-pulse-width-explorer/servo-angle-pulse-width-explorer.pn
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Servo Angle and Pulse Width Explorer

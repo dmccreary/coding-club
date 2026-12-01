@@ -5,6 +5,8 @@ image: sims/pico-pinout-explorer/pico-pinout-explorer.png
 status: built
 library: p5.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Raspberry Pi Pico Pinout Explorer

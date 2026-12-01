@@ -2,6 +2,8 @@
 title: "Name Sign Night Light"
 description: "A NeoPixel sign spelling a name (the example is JASON), with a photo sensor on the back. When the room goes dark it stays lit for 10 minutes, then fades;"
 image: kits/name-sign-night-light/name-sign-night-light.jpg
+social:
+  cards: false
 ---
 
 # Name Sign Night Light

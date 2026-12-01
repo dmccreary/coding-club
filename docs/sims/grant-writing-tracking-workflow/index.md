@@ -5,6 +5,8 @@ image: sims/grant-writing-tracking-workflow/grant-writing-tracking-workflow.png
 status: built
 library: Mermaid
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Grant Writing and Tracking Workflow

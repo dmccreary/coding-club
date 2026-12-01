@@ -2,6 +2,8 @@
 title: "Chrono Smart Clock Kit"
 description: "A round-screen smart clock on a Pico W that sets its own time from the internet and shows the weather, a stopwatch, and a timer. It has 13 labs, needs no s"
 image: kits/clocks-and-watches-sw-gc9b72/clocks-and-watches-sw-gc9b72.jpg
+social:
+  cards: false
 ---
 
 # Chrono Smart Clock Kit

@@ -5,6 +5,8 @@ image: sims/membership-fee-model-comparison/membership-fee-model-comparison.png
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Membership Fee Model Comparison

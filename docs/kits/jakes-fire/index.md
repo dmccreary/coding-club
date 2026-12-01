@@ -2,6 +2,8 @@
 title: "Jake's Fire"
 description: "A small, color-changing tabletop campfire made from programmable RGB LEDs, built from a student's request."
 image: kits/jakes-fire/jakes-fire.jpg
+social:
+  cards: false
 ---
 
 # Jake's Fire

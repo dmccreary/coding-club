@@ -5,6 +5,8 @@ image: sims/funding-partnership-fit-map/funding-partnership-fit-map.png
 status: built
 library: vis-network
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Funding Partnership Fit Map

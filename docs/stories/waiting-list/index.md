@@ -1,7 +1,7 @@
 ---
 title: The Waiting List - Priya Rebuilds Registration Overnight
 description: A graphic-novel story of a club leader overwhelmed by 300 sign-ups for 20 seats - and the mentor-gated registration system she builds to make growth fair.
-image: /stories/waiting-list/cover.png
+image: stories/waiting-list/cover.png
 og:image: /stories/waiting-list/cover.png
 twitter:image: /stories/waiting-list/cover.png
 social:

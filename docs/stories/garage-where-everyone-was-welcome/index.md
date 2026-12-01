@@ -1,7 +1,7 @@
 ---
 title: The Garage Where Everyone Was Welcome
 description: A graphic-novel story of the Homebrew Computer Club - thirty unpaid hobbyists who packed a Menlo Park garage in 1975, traded free knowledge, and helped spark the personal computer revolution.
-image: /stories/garage-where-everyone-was-welcome/cover.png
+image: stories/garage-where-everyone-was-welcome/cover.png
 og:image: /stories/garage-where-everyone-was-welcome/cover.png
 twitter:image: /stories/garage-where-everyone-was-welcome/cover.png
 social:

@@ -5,6 +5,8 @@ image: sims/anatomy-of-a-challenge-card/anatomy-of-a-challenge-card.png
 status: built
 library: Infographic overlay (diagram.js)
 bloom_level: Remember (L1)
+social:
+  cards: false
 ---
 
 # Anatomy of a Challenge Card

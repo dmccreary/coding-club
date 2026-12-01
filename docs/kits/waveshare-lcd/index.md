@@ -2,6 +2,8 @@
 title: "Waveshare RP2040"
 description: "A development board with a 1.28 round IPS LCD, USB-C, a LiPo battery connector, and a built-in accelerometer and gyroscope."
 image: kits/waveshare-lcd/waveshare-lcd.jpg
+social:
+  cards: false
 ---
 
 # Waveshare RP2040

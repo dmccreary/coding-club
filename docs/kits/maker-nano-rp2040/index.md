@@ -2,6 +2,8 @@
 title: "Cytron Maker Nano RP2040"
 description: "A low-cost, high-function RP2040 board with 14 GPIO LEDs, 2 NeoPixels, a piezo buzzer, and 2 Grove ports."
 image: kits/maker-nano-rp2040/maker-nano-rp2040.jpg
+social:
+  cards: false
 ---
 
 # Cytron Maker Nano RP2040

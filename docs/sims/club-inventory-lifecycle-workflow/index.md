@@ -5,6 +5,8 @@ image: sims/club-inventory-lifecycle-workflow/club-inventory-lifecycle-workflow.
 status: built
 library: Mermaid
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Club Inventory Lifecycle Workflow

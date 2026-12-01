@@ -5,6 +5,8 @@ image: sims/led-matrix-pattern-designer/led-matrix-pattern-designer.png
 status: built
 library: p5.js
 bloom_level: Create (L6)
+social:
+  cards: false
 ---
 
 # LED Matrix Pattern Designer

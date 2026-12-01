@@ -2,6 +2,8 @@
 title: "ILI9341 Display Kit"
 description: "A 240x320 color TFT that can draw smooth analog clock faces."
 image: kits/ili9341/ili9341.jpg
+social:
+  cards: false
 ---
 
 # ILI9341 Display Kit

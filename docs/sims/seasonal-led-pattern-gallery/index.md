@@ -5,6 +5,8 @@ image: sims/seasonal-led-pattern-gallery/seasonal-led-pattern-gallery.png
 status: built
 library: p5.js
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Seasonal LED Pattern Gallery

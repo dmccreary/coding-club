@@ -5,6 +5,8 @@ image: sims/intrinsic-vs-extrinsic-motivation-map/intrinsic-vs-extrinsic-motivat
 status: built
 library: Infographic overlay (grid-diagram.js)
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Intrinsic vs Extrinsic Motivation Map

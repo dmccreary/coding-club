@@ -2,6 +2,8 @@
 title: "NeoPixel LED Strip Clock Kits"
 description: "Three art clocks, including a binary clock, built from a strip of low-cost WS2812B NeoPixels."
 image: kits/clocks-and-watches-neopixel/clocks-and-watches-neopixel.jpg
+social:
+  cards: false
 ---
 
 # NeoPixel LED Strip Clock Kits

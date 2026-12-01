@@ -1,7 +1,7 @@
 ---
 title: AI Racing League - Charlie's Retirement Hobby Becomes a Movement
 description: A retired engineer in a Hawaiian shirt discovers self-driving RC cars, wins a $2,000 grant, and turns his high school's gym into an AI racetrack for underserved kids.
-image: /stories/ai-racing-league/cover.png
+image: stories/ai-racing-league/cover.png
 og:image: /stories/ai-racing-league/cover.png
 twitter:image: /stories/ai-racing-league/cover.png
 social:

@@ -2,6 +2,8 @@
 title: "Stopwatch"
 description: "A two-button stopwatch (Start/Stop and Reset) on an OLED display."
 image: kits/stopwatch/stopwatch.jpg
+social:
+  cards: false
 ---
 
 # Stopwatch

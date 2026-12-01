@@ -5,6 +5,8 @@ image: sims/five-computational-thinking-skills/five-computational-thinking-skill
 status: built
 library: Infographic overlay (grid-diagram.js)
 bloom_level: Remember (L1)
+social:
+  cards: false
 ---
 
 # The Five Computational Thinking Skills

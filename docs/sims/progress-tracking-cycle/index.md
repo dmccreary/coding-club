@@ -5,6 +5,8 @@ image: sims/progress-tracking-cycle/progress-tracking-cycle.png
 status: built
 library: Mermaid
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Student Progress Tracking Cycle

@@ -1,7 +1,7 @@
 ---
 title: The Broken Wires on the Motors - One Volunteer's Fix
 description: A true story of how one coding club volunteer traced student frustration to broken motor wires, then rebuilt every motor with solder, heat shrink, and a golden spiral.
-image: /stories/broken-wires/cover.png
+image: stories/broken-wires/cover.png
 og:image: /stories/broken-wires/cover.png
 twitter:image: /stories/broken-wires/cover.png
 social:

@@ -5,6 +5,8 @@ image: sims/gyroscope-orientation-data-explorer/gyroscope-orientation-data-explo
 status: built
 library: p5.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Gyroscope Orientation Data Explorer

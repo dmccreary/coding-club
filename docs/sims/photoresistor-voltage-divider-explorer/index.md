@@ -5,6 +5,8 @@ image: sims/photoresistor-voltage-divider-explorer/photoresistor-voltage-divider
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Photoresistor Voltage Divider Explorer

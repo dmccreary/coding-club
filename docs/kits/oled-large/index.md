@@ -2,6 +2,8 @@
 title: "Large OLED Kit"
 description: "One of the most versatile kits: a bright 128x64 SSD1306 OLED with a Pico W and a DS3231 real-time clock that is accurate to about 2 seconds per month."
 image: kits/oled-large/oled-large.jpg
+social:
+  cards: false
 ---
 
 # Large OLED Kit

@@ -5,6 +5,8 @@ image: sims/physical-computing-loop/physical-computing-loop.png
 status: built
 library: p5.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # The Physical Computing Loop

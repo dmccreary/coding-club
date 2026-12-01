@@ -5,6 +5,8 @@ image: sims/robot-emotion-display-control-panel/robot-emotion-display-control-pa
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Robot Emotion Display Control Panel

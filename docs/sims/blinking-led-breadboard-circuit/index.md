@@ -5,6 +5,8 @@ image: sims/blinking-led-breadboard-circuit/blinking-led-breadboard-circuit.png
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Blinking LED Breadboard Circuit

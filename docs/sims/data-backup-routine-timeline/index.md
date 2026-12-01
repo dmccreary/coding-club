@@ -5,6 +5,8 @@ image: sims/data-backup-routine-timeline/data-backup-routine-timeline.png
 status: built
 library: vis-timeline
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Data Backup Routine Timeline

@@ -1,7 +1,7 @@
 ---
 title: The Sticky Notes on the Whiteboard - Sam Builds a Retrospective Habit
 description: A graphic-novel story of a coding club that stopped repeating the same mistakes once someone started a five-minute sticky-note debrief after every session.
-image: /stories/sticky-notes-whiteboard/cover.png
+image: stories/sticky-notes-whiteboard/cover.png
 og:image: /stories/sticky-notes-whiteboard/cover.png
 twitter:image: /stories/sticky-notes-whiteboard/cover.png
 social:

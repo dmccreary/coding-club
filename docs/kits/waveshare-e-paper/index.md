@@ -2,6 +2,8 @@
 title: "Waveshare E-Paper Display"
 description: "A 1.54 152x152 black-and-white e-paper module that is readable in sunlight."
 image: kits/waveshare-e-paper/waveshare-e-paper.jpg
+social:
+  cards: false
 ---
 
 # Waveshare E-Paper Display

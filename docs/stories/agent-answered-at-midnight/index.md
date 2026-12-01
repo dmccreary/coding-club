@@ -1,7 +1,7 @@
 ---
 title: The Agent That Answered at Midnight - Mei Gets Her Evenings Back
 description: A graphic-novel story of a coding club leader drowning in midnight registration email who builds a carefully guardrailed AI agent - and gets her evenings back for the kids.
-image: /stories/agent-answered-at-midnight/cover.png
+image: stories/agent-answered-at-midnight/cover.png
 og:image: /stories/agent-answered-at-midnight/cover.png
 twitter:image: /stories/agent-answered-at-midnight/cover.png
 social:

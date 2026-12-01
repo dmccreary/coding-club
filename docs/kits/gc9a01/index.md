@@ -2,6 +2,8 @@
 title: "GC9A01 Display Kit"
 description: "A 240x240 round color display connected over SPI, used for watch faces."
 image: kits/gc9a01/gc9a01.jpg
+social:
+  cards: false
 ---
 
 # GC9A01 Display Kit

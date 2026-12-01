@@ -5,6 +5,8 @@ image: sims/mentor-recruiting-channel-effectiveness/mentor-recruiting-channel-ef
 status: built
 library: Chart.js
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Mentor Recruiting Channel Effectiveness

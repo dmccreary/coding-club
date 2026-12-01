@@ -2,6 +2,8 @@
 title: "Mood Ring Thermometer"
 description: "The SHT40 sensor paired with a low-cost round GC9A01 smartwatch display that changes color with the temperature."
 image: kits/sht40-temp-display/sht40-temp-display.jpg
+social:
+  cards: false
 ---
 
 # Mood Ring Thermometer

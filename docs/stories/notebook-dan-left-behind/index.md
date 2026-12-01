@@ -1,7 +1,7 @@
 ---
 title: The Notebook Dan Left Behind
 description: A graphic-novel story of a coding club founder whose three years of writing everything down let a co-leader take over with two weeks' notice and never miss a session.
-image: /stories/notebook-dan-left-behind/cover.png
+image: stories/notebook-dan-left-behind/cover.png
 og:image: /stories/notebook-dan-left-behind/cover.png
 twitter:image: /stories/notebook-dan-left-behind/cover.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Imagine, Create, Share, Reflect
 description: A graphic-novel story of how MIT researcher Mitchel Resnick turned a "Lifelong Kindergarten" philosophy into Scratch, the block-based language that gave millions of kids their first taste of coding.
-image: /stories/imagine-create-share-reflect/cover.png
+image: stories/imagine-create-share-reflect/cover.png
 og:image: /stories/imagine-create-share-reflect/cover.png
 twitter:image: /stories/imagine-create-share-reflect/cover.png
 social:

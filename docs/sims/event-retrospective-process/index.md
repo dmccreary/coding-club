@@ -5,6 +5,8 @@ image: sims/event-retrospective-process/event-retrospective-process.png
 status: built
 library: Mermaid
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # The Event Retrospective Process

@@ -5,6 +5,8 @@ image: sims/ai-tool-selection-radar/ai-tool-selection-radar.png
 status: built
 library: Chart.js
 bloom_level: Evaluate (L5)
+social:
+  cards: false
 ---
 
 # AI Tool Selection Radar

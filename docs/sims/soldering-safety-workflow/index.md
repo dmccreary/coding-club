@@ -5,6 +5,8 @@ image: sims/soldering-safety-workflow/soldering-safety-workflow.png
 status: built
 library: Mermaid
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Soldering Safety Workflow

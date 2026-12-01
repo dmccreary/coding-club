@@ -5,6 +5,8 @@ image: sims/push-button-digital-input-circuit/push-button-digital-input-circuit.
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Push Button Digital Input Circuit

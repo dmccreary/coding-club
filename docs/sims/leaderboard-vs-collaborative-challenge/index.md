@@ -5,6 +5,8 @@ image: sims/leaderboard-vs-collaborative-challenge/leaderboard-vs-collaborative-
 status: built
 library: Infographic overlay (grid-diagram.js)
 bloom_level: Evaluate (L5)
+social:
+  cards: false
 ---
 
 # Leaderboard vs Collaborative Challenge

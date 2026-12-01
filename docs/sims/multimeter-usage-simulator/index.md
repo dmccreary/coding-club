@@ -5,6 +5,8 @@ image: sims/multimeter-usage-simulator/multimeter-usage-simulator.png
 status: built
 library: p5.js
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Multimeter Usage Simulator

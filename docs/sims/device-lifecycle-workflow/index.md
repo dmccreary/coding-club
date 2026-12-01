@@ -5,6 +5,8 @@ image: sims/device-lifecycle-workflow/device-lifecycle-workflow.png
 status: built
 library: Mermaid
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Device Lifecycle Workflow

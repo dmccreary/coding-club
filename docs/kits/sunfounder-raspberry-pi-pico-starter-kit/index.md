@@ -2,6 +2,8 @@
 title: "SunFounder Raspberry Pi Pico Starter Kit"
 description: "A mid-range SunFounder Pico starter kit (eBay listing) compared in Chapter 21. Prices shown do not include shipping."
 image: kits/sunfounder-raspberry-pi-pico-starter-kit/sunfounder-raspberry-pi-pico-starter-kit.jpg
+social:
+  cards: false
 ---
 
 # SunFounder Raspberry Pi Pico Starter Kit

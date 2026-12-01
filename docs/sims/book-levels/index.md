@@ -5,6 +5,8 @@ image: sims/book-levels/book-levels.png
 status: built
 library: p5.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Levels of Intelligent Textbook Sophistication

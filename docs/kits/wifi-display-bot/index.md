@@ -2,6 +2,8 @@
 title: "WiFi Display Bot"
 description: "The WiFi Bot plus an OLED that shows its status as it connects to WiFi and serves a web-page driver control."
 image: kits/wifi-display-bot/wifi-display-bot.jpg
+social:
+  cards: false
 ---
 
 # WiFi Display Bot

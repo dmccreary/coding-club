@@ -5,6 +5,8 @@ image: sims/mentor-gated-registration-flow/mentor-gated-registration-flow.png
 status: built
 library: Mermaid
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Mentor-Gated Registration Flow

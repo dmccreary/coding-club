@@ -5,6 +5,8 @@ image: sims/peripheral-management-layers/peripheral-management-layers.png
 status: built
 library: Infographic overlay (grid-diagram.js)
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Peripheral and Storage Management Layers

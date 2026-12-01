@@ -1,7 +1,9 @@
 ---
-title: "2.1" Smartwatch Kit"
+title: '2.1" Smartwatch Kit'
 description: "The same labs on a bigger 360x360 round GC9B72 display. A copy of this kit is also the demo kit at The Thinking Spot."
 image: kits/robot-faces-sw-gc9b72/robot-faces-sw-gc9b72.jpg
+social:
+  cards: false
 ---
 
 # 2.1" Smartwatch Kit

@@ -2,6 +2,8 @@
 title: "Ultrasonic Bot"
 description: "A version of the base robot that uses an HC-SR04 ultrasonic ping sensor for distance."
 image: kits/ultrasonic-bot/ultrasonic-bot.jpg
+social:
+  cards: false
 ---
 
 # Ultrasonic Bot

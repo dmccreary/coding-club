@@ -2,6 +2,8 @@
 title: "Display Bot"
 description: "The base robot with a bright 2.42 128x64 OLED, large enough to read the robot's numbers while standing over it."
 image: kits/display-bot/display-bot.jpg
+social:
+  cards: false
 ---
 
 # Display Bot

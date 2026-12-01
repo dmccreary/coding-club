@@ -5,6 +5,8 @@ image: sims/promotional-materials-recruiting-rubric/promotional-materials-recrui
 status: built
 library: p5.js
 bloom_level: Evaluate (L5)
+social:
+  cards: false
 ---
 
 # Promotional Materials Recruiting Rubric

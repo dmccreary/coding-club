@@ -5,6 +5,8 @@ image: sims/feedback-form-annotated/feedback-form-annotated.png
 status: built
 library: Infographic overlay (grid-diagram.js)
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Annotated Feedback Form

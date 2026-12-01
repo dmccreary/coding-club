@@ -5,6 +5,8 @@ image: sims/four-scheduling-models/four-scheduling-models.png
 status: built
 library: Infographic overlay (grid-diagram.js)
 bloom_level: Evaluate (L5)
+social:
+  cards: false
 ---
 
 # Four Coding Club Scheduling Models

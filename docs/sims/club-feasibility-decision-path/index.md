@@ -5,6 +5,8 @@ image: sims/club-feasibility-decision-path/club-feasibility-decision-path.png
 status: built
 library: Mermaid
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Should You Start This Club?

@@ -2,6 +2,8 @@
 title: "MAX98357A I2S Amplifier Kit"
 description: "Replaces the robot's single-tone piezo beep with a class-D amplifier chip that drives a real speaker loud enough to fill a room on three AA batteries."
 image: kits/max98357a-amp/max98357a-amp.jpg
+social:
+  cards: false
 ---
 
 # MAX98357A I2S Amplifier Kit

@@ -5,6 +5,8 @@ image: sims/student-growth-portfolio-network/student-growth-portfolio-network.pn
 status: built
 library: vis-network
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Student Growth to Portfolio Network

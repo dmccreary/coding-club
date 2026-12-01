@@ -5,6 +5,8 @@ image: sims/data-retention-schedule/data-retention-schedule.png
 status: built
 library: Infographic overlay (grid-diagram.js)
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Data Retention Schedule by Type

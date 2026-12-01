@@ -5,6 +5,8 @@ image: sims/oled-coordinate-system/oled-coordinate-system.png
 status: built
 library: p5.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # OLED Coordinate System

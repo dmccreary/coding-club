@@ -5,6 +5,8 @@ image: sims/anonymized-attendance-chart/anonymized-attendance-chart.png
 status: built
 library: Chart.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Anonymized Attendance Chart

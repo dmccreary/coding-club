@@ -5,6 +5,8 @@ image: sims/frustration-escalation-response-flow/frustration-escalation-response
 status: built
 library: Mermaid
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Frustration Escalation Response Flow

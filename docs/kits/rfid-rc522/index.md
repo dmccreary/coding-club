@@ -2,6 +2,8 @@
 title: "RC522 RFID Kit"
 description: "A popular 13.56 MHz RFID card reader with strong MicroPython support, wired to a Pico."
 image: kits/rfid-rc522/rfid-rc522.jpg
+social:
+  cards: false
 ---
 
 # RC522 RFID Kit

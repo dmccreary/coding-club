@@ -5,6 +5,8 @@ image: sims/seven-segment-display/seven-segment-display.png
 status: built
 library: p5.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # Seven Segment Display Explorer

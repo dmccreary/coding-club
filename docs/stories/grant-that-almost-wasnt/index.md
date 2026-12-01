@@ -1,7 +1,7 @@
 ---
 title: The Grant That Almost Wasn't - Funding a Year Without Fees
 description: A graphic-novel story of a volunteer treasurer whose kit budget ran dry - her first grant application was rejected, but a rewritten proposal funded a full year of free coding sessions.
-image: /stories/grant-that-almost-wasnt/cover.png
+image: stories/grant-that-almost-wasnt/cover.png
 og:image: /stories/grant-that-almost-wasnt/cover.png
 twitter:image: /stories/grant-that-almost-wasnt/cover.png
 social:

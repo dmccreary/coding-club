@@ -5,6 +5,8 @@ image: sims/pwm-analog-output-brightness-explorer/pwm-analog-output-brightness-e
 status: built
 library: p5.js
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # PWM Analog Output Brightness Explorer

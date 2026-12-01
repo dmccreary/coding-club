@@ -1,7 +1,9 @@
 ---
-title: "1.2" Smartwatch Kit"
+title: '1.2" Smartwatch Kit'
 description: "The OLED faces labs ported to a 240x240 round color GC9A01 display, the same panel used in cheap smartwatches."
 image: kits/smartwatch/smartwatch.jpg
+social:
+  cards: false
 ---
 
 # 1.2" Smartwatch Kit

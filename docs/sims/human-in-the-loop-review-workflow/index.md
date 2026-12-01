@@ -5,6 +5,8 @@ image: sims/human-in-the-loop-review-workflow/human-in-the-loop-review-workflow.
 status: built
 library: Mermaid
 bloom_level: Evaluate (L5)
+social:
+  cards: false
 ---
 
 # Human-in-the-Loop Review Workflow

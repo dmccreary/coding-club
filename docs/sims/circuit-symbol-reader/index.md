@@ -5,6 +5,8 @@ image: sims/circuit-symbol-reader/circuit-symbol-reader.png
 status: built
 library: p5.js
 bloom_level: Remember (L1)
+social:
+  cards: false
 ---
 
 # Circuit Symbol Reader

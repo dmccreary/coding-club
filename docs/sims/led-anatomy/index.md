@@ -5,6 +5,8 @@ image: sims/led-anatomy/led-anatomy.png
 status: built
 library: Infographic overlay (diagram.js)
 bloom_level: Remember (L1)
+social:
+  cards: false
 ---
 
 # LED Anatomy

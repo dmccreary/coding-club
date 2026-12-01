@@ -5,6 +5,8 @@ image: sims/club-playbook-assembly-workflow/club-playbook-assembly-workflow.png
 status: built
 library: Mermaid
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # From Scattered Knowledge to a Club Playbook

@@ -2,6 +2,8 @@
 title: "Value Raspberry Pi Pico Starter Kit (eBay)"
 description: "A value-priced Raspberry Pi Pico starter kit sold on eBay, compared in Chapter 21 as the low end of the starter-kit price range. Prices shown do not includ"
 image: kits/value-raspberry-pi-pico-starter-kit-ebay/value-raspberry-pi-pico-starter-kit-ebay.jpg
+social:
+  cards: false
 ---
 
 # Value Raspberry Pi Pico Starter Kit (eBay)

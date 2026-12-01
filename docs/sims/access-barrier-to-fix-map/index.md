@@ -5,6 +5,8 @@ image: sims/access-barrier-to-fix-map/access-barrier-to-fix-map.png
 status: built
 library: vis-network
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Access Barrier to Fix Map

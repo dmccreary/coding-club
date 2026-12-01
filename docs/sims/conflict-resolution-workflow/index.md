@@ -5,6 +5,8 @@ image: sims/conflict-resolution-workflow/conflict-resolution-workflow.png
 status: built
 library: Mermaid
 bloom_level: Apply (L3)
+social:
+  cards: false
 ---
 
 # Handling a Conflict or Complaint

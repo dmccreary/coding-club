@@ -5,6 +5,8 @@ image: sims/consent-collection-workflow/consent-collection-workflow.png
 status: built
 library: Mermaid
 bloom_level: Analyze (L4)
+social:
+  cards: false
 ---
 
 # Guardian Consent Collection Workflow

@@ -2,6 +2,8 @@
 title: "SHT40 Temperature and Humidity"
 description: "A beginner lab that reads air temperature and humidity from the tiny SHT40 I2C sensor and shows both numbers changing live."
 image: kits/sht40-temp/sht40-temp.jpg
+social:
+  cards: false
 ---
 
 # SHT40 Temperature and Humidity

@@ -5,6 +5,8 @@ image: sims/ai-lesson-customization-workflow/ai-lesson-customization-workflow.pn
 status: built
 library: Mermaid
 bloom_level: Understand (L2)
+social:
+  cards: false
 ---
 
 # From Observation to Customized Lesson

@@ -5,6 +5,8 @@ image: sims/breadboard-tie-point-explorer/breadboard-tie-point-explorer.png
 status: built
 library: p5.js
 bloom_level: Remember (L1)
+social:
+  cards: false
 ---
 
 # Breadboard Tie Point Explorer

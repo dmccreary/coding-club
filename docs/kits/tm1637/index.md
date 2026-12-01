@@ -2,6 +2,8 @@
 title: "TM1637 LED Display"
 description: "A very popular, low-cost 4-digit 7-segment module for clocks, counters, and other number displays."
 image: kits/tm1637/tm1637.jpg
+social:
+  cards: false
 ---
 
 # TM1637 LED Display
