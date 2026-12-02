@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/coding-club/)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
@@ -28,7 +29,8 @@ The book follows a coding club from its first interest survey and charter throug
 computing, device management, inclusive outreach, funding, AI-assisted operations, mentor development, and
 leadership succession. Its central principle is that a strong club should outlast any single founder.
 
-This is a Level 2+ intelligent textbook built with MkDocs Material. A 657-concept learning graph records
+This is a Level 2+ intelligent textbook built with MkDocs Material. It also builds with Zensical, the
+Rust-based successor to MkDocs from the same team. A 657-concept learning graph records
 dependencies and helps sequence the chapters. Interactive MicroSims let readers explore systems and decisions,
 while the glossary, FAQ, chapter quizzes, diagrams, stories, and learning mascot provide several ways to enter and
 review the material. Content development uses an AI-assisted skill pipeline with human authorship and review.
@@ -94,7 +96,8 @@ plugin used by this site:
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-python -m pip install "mkdocs-material[imaging]" mkdocs-glightbox
+python -m pip install "mkdocs-material[imaging]" mkdocs-glightbox   # the established builder
+python -m pip install zensical                                     # the new one
 ```
 
 ### Build the Site
@@ -103,12 +106,14 @@ Run the strict build to catch missing pages, broken internal links, and navigati
 
 ```bash
 mkdocs build --strict
+# or: zensical build -s
 ```
 
 ### Preview Locally
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Then open [http://localhost:8000](http://localhost:8000). MkDocs watches the source files and rebuilds the local
@@ -116,12 +121,9 @@ site when content changes.
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This builds the site and publishes it to the repository's `gh-pages` branch. Confirm the generated site locally
-before deploying.
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ## Usage and Content Development
 
@@ -224,6 +226,7 @@ BibTeX:
 This project uses and benefits from:
 
 - [MkDocs](https://www.mkdocs.org/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - [p5.js](https://p5js.org/) for interactive graphics and simulations
 - [Chart.js](https://www.chartjs.org/) for interactive charts
 - [Mermaid](https://mermaid.js.org/) for diagrams and workflows
